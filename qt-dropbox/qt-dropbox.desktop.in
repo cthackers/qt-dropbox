@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=QT Dropbox
+Exec=@CMAKE_INSTALL_FULL_BINDIR@/qt-dropbox
+Icon=document-save
+Terminal=false
+Categories=Utility;
